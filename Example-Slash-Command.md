@@ -1,5 +1,5 @@
 # Example Slash Command
-[relevant code](https://github.com/RocketChat/Rocket.Chat.Demo.App/blob/master/commands/ExampleCommand.ts)
+[relevant code](https://github.com/RocketChat/Rocket.Chat.Demo.App/blob/master/commands/ExampleCommand.ts) **Author**: [Duda Nogueira](http://github.com/dudanogueira/)
 
 ## Message Example
 Run:
