@@ -1,9 +1,9 @@
-# Example Slash Command
-[relevant code](https://github.com/RocketChat/Rocket.Chat.Demo.App/blob/master/commands/ExampleCommand.ts) 
-
-**Author**: [Duda Nogueira](http://github.com/dudanogueira/)
-
+# About
 **Objective**: Create `/example` command with sub command pattern best practices showing how to send a **Message** or **Notification** at the same channel the command was run or a **Direct Message** to the user that has run the command.
+
+**Author**: [Duda Nogueira](http://github.com/dudanogueira/) 
+
+[relevant code](https://github.com/RocketChat/Rocket.Chat.Demo.App/blob/master/commands/ExampleCommand.ts) 
 
 ## Message Example
 Run:
