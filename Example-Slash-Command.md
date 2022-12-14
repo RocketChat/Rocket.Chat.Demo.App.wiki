@@ -3,6 +3,8 @@
 
 **Author**: [Duda Nogueira](http://github.com/dudanogueira/)
 
+**Objective**: Create `/example` command with sub command pattern best practices showing how to send a **Message** or **Notification** at the same channel the command was run or a **Direct Message** to the user that has run the command.
+
 ## Message Example
 Run:
 `/example message` you should get
