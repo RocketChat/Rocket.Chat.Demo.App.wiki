@@ -28,11 +28,18 @@ as a third option, you can run:
 ## What just hapenned?
 Each installed app in Rocket.Chat will get it's own user, like on this example, **demo-app.bot**. If you don't set the sender of that notification or message, it will default to that user.
 
+We have executed the `/example` with a first argument. This argument defines what the app needs to do. Also, if you run the command without any argument, it will notice that and return the same content of the help sub command.
+
 ## Some good practices
 
-Of course, writing `/example notification` is not practical, and with time, you will want a shortcuts for that. So we added already some aliases and a help content to make it explicit. It is always a good practice to guide your user on how to use your command. If, for instance, the user try a **non existent sub command**, for example, `/example asdasd` this is what will happen:
+Of course, writing `/example notification` is not practical, and with time, you will want a shortcut for that. So we added already some aliases and a help content to make it explicit. It is always a good practice to guide your user on how to use your command. If, for instance, the user try a **non existent sub command**, for example, `/example asdasd` this is what will happen:
 
 ![image](https://user-images.githubusercontent.com/1761174/207600365-ee0b27f3-31ac-4453-8fbc-566b477e8213.png)
 
+When creating commands, consider that not everybody like the `/slashcommand`. 
+
+And that's ok :smiley: 
+
+We can register an **Action Button** on certain contexts of Rocket.Chat (a room or message, for example) and open a **Modal or Contextual** bar with some interface elements.
 
 
