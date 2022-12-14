@@ -15,6 +15,14 @@ also, you can run:
 
 ![image](https://user-images.githubusercontent.com/1761174/207168022-dd824bdf-71e7-4468-aa5e-9f046cfb2b07.png)
 
+## Direct Example
+as a third option, you can run:
+`/example direct`
+
+![demo-app-direct](https://user-images.githubusercontent.com/1761174/207600086-a09de90e-e3a2-4bd4-b336-95894ae53620.png)
+
+
+
 ## What just hapenned?
 Each installed app in Rocket.Chat will get it's own user, like on this example, **demo-app.bot**. If you don't set the sender of that notification or message, it will default to that user.
 
@@ -22,6 +30,7 @@ Each installed app in Rocket.Chat will get it's own user, like on this example, 
 
 Of course, writing `/example notification` is not practical, and with time, you will want a shortcuts for that. So we added already some aliases and a help content to make it explicit. It is always a good practice to guide your user on how to use your command. If, for instance, the user try a **non existent sub command**, for example, `/example asdasd` this is what will happen:
 
-![image](https://user-images.githubusercontent.com/1761174/207172562-1639fc5e-f7c0-45da-8ba1-2016fb7fc7ac.png)
+![image](https://user-images.githubusercontent.com/1761174/207600365-ee0b27f3-31ac-4453-8fbc-566b477e8213.png)
+
 
 
