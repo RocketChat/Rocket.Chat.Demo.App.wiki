@@ -20,7 +20,7 @@ public async extendConfiguration(configuration: IConfigurationExtend) {
 ```
 
 # Consuming a registered API
-Now that your API is registered, let's check it out. If you go to your App Page, under the tab details, you can already see it there:
+Now that your API is registered, let's check it out. If you go to your App Page, under the **Details tab**, you can already see it there:
 ![image](https://user-images.githubusercontent.com/1761174/207703683-1cd1c96f-c0e0-4a68-8224-1b4aa18c1da0.png)
 
 Great! if you execute the curl command, this will happen:
