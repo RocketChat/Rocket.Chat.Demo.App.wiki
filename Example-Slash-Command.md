@@ -26,6 +26,8 @@ as a third option, you can run:
 # What have just happened?
 Each installed app in Rocket.Chat will get it's own user, like on this example, **demo-app.bot**. If you don't set the sender of that notification or message, it will default to that user.
 
+Be aware that, in order to our **demo-app.bot** _send a message_ to a room, it must be added to that room, first.
+
 We have executed the `/example` with a first argument. This argument defines what the app needs to do. Also, if you run the command without any argument, it will notice that and return the same content of the help sub command.
 
 # Good practices
