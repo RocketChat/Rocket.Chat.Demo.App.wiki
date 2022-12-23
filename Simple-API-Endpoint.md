@@ -46,4 +46,4 @@ Oh, nice! Now we got the payload.
 
 ![image](https://user-images.githubusercontent.com/1761174/207706079-546a93a0-f52a-48dc-90fe-078667585a48.png)
 
-You can also store those payloads inside Rocket.Chat using it's robust persistence capabilities. But that's another demo :see_no_evil: 
+You can also store those payloads inside Rocket.Chat using it's robust persistence capabilities or register other methods for that endpoint, like GET, DELETE, PUT, etc. But that's another demo :see_no_evil:
